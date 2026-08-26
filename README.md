@@ -1,6 +1,6 @@
 
 
-# Mini OLAP System Explained for Beginners
+# Mini OLAP System Explained 
 
 The goal of this project is to take basic sales data and organize it in a way that allows us to ask complex analytical questions quickly. This is what **OLAP (Online Analytical Processing)** is all about.
 
